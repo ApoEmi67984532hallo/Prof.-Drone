@@ -342,8 +342,7 @@ elif st.session_state.schritt == "tag4_ergebnis":
         st.write("Obwohl du etwas enttäuscht warst, gehst du ins Bett.")
 
     st.divider()
-    st.subheader("🌙 
-    ~ TAG 4 IST VORBEI ~")
+    st.subheader("🌙 ~ TAG 4 IST VORBEI ~")
 
     if st.button("☀️ Weiter zu Tag 5 ➡️", use_container_width=True):
         if st.session_state.q1 == "B":
